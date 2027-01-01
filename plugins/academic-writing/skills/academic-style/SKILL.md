@@ -3,12 +3,13 @@ name: academic-style
 description: >-
   The style guide for academic prose: clarity and story, academic conventions
   (APA 7, EASE), claim strength, AI tells, and grammar, each rule with its why
-  and an example. Use when checking, editing or drafting the prose of a paper, a
-  cover letter or a reviewer reply, when another skill asks for it (e.g.
-  /refine), or when the user says "check this against academic-style".
+  and an example. Use when checking, editing or drafting a passage of academic
+  prose, a cover letter or a reviewer reply, when another skill asks for it (e.g.
+  /refine), or when the user says "check this against academic-style". To work
+  through a section of a manuscript with the user, use refine.
 license: MIT
 metadata:
-  version: "0.1.0"
+  version: "0.2.0"
 ---
 
 # Academic style
@@ -76,7 +77,10 @@ guide gives a default; the paper's recorded decisions can choose the other
 option. Before the first finding on a paper, look for a "Paper choices" list
 in its AGENTS.md or CLAUDE.md. If a choice is missing, ask the author all
 missing choices in one question, with the default as the recommended answer.
-Write the answers into that list, and do not ask again for that paper.
+Write the answers into that list, and do not ask again for that paper. If the
+paper has neither file, create `CLAUDE.md` beside the manuscript with this list, and
+say so. The list also holds a line `Rejected words: …`: words and forms that the
+author turned down because they sound generated. Treat each as a T rule.
 
 | Choice | Default | Other option |
 | --- | --- | --- |

@@ -10,7 +10,7 @@
     {
       "name": "academic-writing",
       "source": "./plugins/academic-writing",
-      "description": "Refine an article one beat at a time, and check its prose against a style guide for academic writing.",
+      "description": "Refine the text of an article one beat at a time, check its references and numbers, follow a style guide for academic writing, and make a Word copy for co-authors or a PDF preprint.",
       "category": "productivity",
       "tags": ["academic-writing", "research", "journal-article", "style-guide", "apa"]
     }

@@ -1,0 +1,8 @@
+apa.csl is the "APA Style 7th edition" file of the Citation Style Language project:
+https://github.com/citation-style-language/styles
+
+It is shipped unchanged. Its authors and contributors are listed at the top of the file.
+It is licensed under Creative Commons Attribution-ShareAlike 3.0 (CC BY-SA 3.0):
+https://creativecommons.org/licenses/by-sa/3.0/
+
+The MIT licence of this plugin does not cover it.

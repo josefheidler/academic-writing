@@ -177,10 +177,9 @@ the Conclusion and the Abstract.
 ## Claude's own tells
 
 No published list of Claude's own habits was found (October 2026). When the
-author rejects a word or a form in Claude's text because it sounds generated,
-add it here with the date, and treat it as a T rule from then on.
-
-- (none yet)
+author rejects a word or a form in Claude's text because it sounds generated, add
+it to the `Rejected words` line of the paper choices (SKILL.md says where), and
+treat it as a T rule for that paper from then on.
 
 ## Sources
 
